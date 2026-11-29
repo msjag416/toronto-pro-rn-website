@@ -165,3 +165,4 @@ All page text was rewritten to leave out JoAnne's banned AI words and em dashes 
 
 ## Pinterest (November 28, 2026)
 torontoprorn.com is claimed on JoAnne's Pinterest business account (@prorninc), so her name and profile show on every pin made from the site. The claim depends on one line near the top of index.html: `<meta name="p:domain_verify" content="bbaeb38efd24bcdb126c9381047fc8b6"/>`. Leave it in place, or Pinterest will drop the claim. The same line is on burnouttobalanceguide.com. The site's existing og:title, og:description and og:image lines are what Pinterest shows on pins linked to these pages.
+Pin images for Pinterest live in **media/pins/** (one 1000 x 1500 picture per guide or page). Pinterest pulls them from here, so don't delete them or the pins lose their pictures.
