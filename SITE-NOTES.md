@@ -1,6 +1,6 @@
 # torontoprorn.com: how the site works
 
-Last updated: November 26, 2026 (Plastic Surgery Recovery Planner page and homepage section)
+Last updated: November 28, 2026 (Pinterest claim tag)
 
 ## The files
 
@@ -162,3 +162,6 @@ Microsoft Clarity records how visitors use the site (heatmaps, scroll depth, ses
 
 ## Wording rule (November 26, 2026)
 All page text was rewritten to leave out JoAnne's banned AI words and em dashes (her /joanne-voice list). Patient reviews and job titles (Registered Practical Nurse, personal support worker) stay as written, and medical uses like blood pressure or JP drain are fine. Any new text added to the site follows the same list.
+
+## Pinterest (November 28, 2026)
+torontoprorn.com is claimed on JoAnne's Pinterest business account (@prorninc), so her name and profile show on every pin made from the site. The claim depends on one line near the top of index.html: `<meta name="p:domain_verify" content="bbaeb38efd24bcdb126c9381047fc8b6"/>`. Leave it in place, or Pinterest will drop the claim. The same line is on burnouttobalanceguide.com. The site's existing og:title, og:description and og:image lines are what Pinterest shows on pins linked to these pages.
