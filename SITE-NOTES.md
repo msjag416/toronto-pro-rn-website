@@ -1,6 +1,6 @@
 # torontoprorn.com: how the site works
 
-Last updated: November 28, 2026 (Pinterest claim tag)
+Last updated: December 2, 2026 (homepage design refresh)
 
 ## The files
 
@@ -26,7 +26,7 @@ The VIP page for high net worth clients, international medical travellers, hotel
 
 **The packages and prices:** one flat concierge rate of $195 USD an hour across four lengths (CAD for clients in Canada, USD for clients outside Canada):
 - 12 hours, The First Night: $2,340 USD / $3,275 CAD
-- 24 hours, The Executive Day (renamed from "The Executive Reset" in November 2026; the PDF summary still shows the old name until it is remade): $4,680 USD / $6,550 CAD
+- 24 hours, The Executive Day (renamed from "The Executive Reset" in November 2026): $4,680 USD / $6,550 CAD
 - 36 hours, The Extended Recovery: $7,020 USD / $9,820 CAD
 - 48 hours, The Complete Recovery: $9,360 USD / $13,100 CAD (also includes hotel stay coordination, preparation for drain removal and the flight-readiness report)
 
@@ -58,7 +58,7 @@ If JavaScript doesn't run, the card is still a date box and a working "Start my 
 
 On the main page, the "What your first night with a recovery nurse looks like" section reacts as the visitor scrolls. A clock ring fills from arrival to morning, a heartbeat line runs beside it, the hour being read lights up while the others dim, and a "Reserve my surgery date" button stays pinned next to it on computers. On phones the ring shrinks into a slim bar that stays under the top menu. At the final step the moon turns into a sun.
 
-**Changing the words:** edit the five steps in index.html as normal (search for "HOUR 0"). Each step also has small labels that feed the ring (`data-top`, `data-main`, `data-sub`), for example "Hours / 1–4 / Close monitoring". If you change a step's wording, update its labels so they still match. Add or remove a step by copying one of the five blocks, and the ring adjusts on its own.
+**Changing the words:** edit the five steps in index.html as normal (search for "Hour 0"). Each step also has small labels that feed the ring (`data-top`, `data-main`, `data-sub`), for example "Hours / 1–4 / Close monitoring". If you change a step's wording, update its labels so they still match. Add or remove a step by copying one of the five blocks, and the ring adjusts on its own.
 
 **Where the code lives:** all of its styling is inside index.html (the block marked "First night: scroll-driven night dial"), and the scroll behaviour is the `initNightDial` function near the bottom. Because of that, styles.css does not need rebuilding for this section.
 
@@ -166,3 +166,22 @@ All page text was rewritten to leave out JoAnne's banned AI words and em dashes 
 ## Pinterest (November 28, 2026)
 torontoprorn.com is claimed on JoAnne's Pinterest business account (@prorninc), so her name and profile show on every pin made from the site. The claim depends on one line near the top of index.html: `<meta name="p:domain_verify" content="bbaeb38efd24bcdb126c9381047fc8b6"/>`. Leave it in place, or Pinterest will drop the claim. The same line is on burnouttobalanceguide.com. The site's existing og:title, og:description and og:image lines are what Pinterest shows on pins linked to these pages.
 Pin images for Pinterest live in **media/pins/** (one 1000 x 1500 picture per guide or page). Pinterest pulls them from here, so don't delete them or the pins lose their pictures.
+
+## Homepage design refresh (December 2, 2026)
+Done with JoAnne's design skill. Colours stayed the same; only the homepage (index.html) changed.
+- **Top of the page:** the headline now runs the full width, centred and much larger, with one short line under it. The "Reserve your night" card and JoAnne's photo sit side by side underneath (stacked on phones). The long opening paragraph was replaced by that one line; JoAnne's credentials are on her photo caption and in the About section. Its styling is in the block marked "Hero refresh (December 2026)" in index.html, so styles.css does not need rebuilding.
+- **Small capital-letter labels removed:** the little ALL-CAPS lines above each section heading are gone. Card labels such as "Reserve your night" and "Your estimate" stay, written in normal sentence case.
+- **First-night labels:** the step labels ("Hour 0 · Arrival and initial assessment") are in sentence case.
+- **Procedure cards:** each card shows its first few lines with a "Read more" link that opens the rest. All the text is still in the page, so Google reads every word. The script is the small block marked "Procedure cards: Read more toggle" at the bottom of index.html.
+- **27+ years:** the About section and the FAQ now say 27+ years and 14+ years.
+- **Search wording (same day):** the main headline now starts with a smaller line, "Plastic surgery recovery nurse in Toronto", which is part of the main heading on purpose so Google reads it; please keep it. The browser tab title is now "Plastic Surgery Recovery Nurse Toronto, Canada | ProRN" (54 characters, so Google doesn't cut it off), and the Pinterest/social titles match. Six section headings were renamed to say what each section is about: the planner, "You'll know your private recovery nurse by name before she arrives", "Reviews from Toronto plastic surgery recovery patients", "Recovery nurse cost in Toronto: $85 an hour, 8-hour minimum", "Questions patients ask before booking a recovery nurse" and "Book your recovery nurse: tell me your surgery date". The homepage date in sitemap.xml is December 2, 2026.
+
+## Fonts: Manrope on every page (December 2, 2026)
+JoAnne compared three font choices in the preview and picked Option A: **Manrope** for everything, with bold, tight headings. It replaced Fraunces (headings), Karla (body text) and JetBrains Mono (small labels) on every page: the homepage, intake form, international, concierge, planner page, clinic request page, the August schedule and all 11 guides.
+- **styles.css** now names Manrope wherever it used to name the old fonts, and its last lines make headings bold (weight 700) with slightly tighter letter spacing. Every page that uses styles.css picks this up.
+- Each page's Google Fonts line now loads only Manrope (weights 400 to 800). The concierge page has its own style block: its font settings (--serif, --sans and --mono) all point to Manrope, and a block marked "Option A fonts" at the end of its styles makes its headings bold.
+- The guides' article headings are made bold by a line at the end of styles.css (search for "article-body").
+- The printable concierge PDF (concierge-summary.pdf) was remade the same day in Manrope (see below).
+
+## Concierge PDF remade (December 2, 2026)
+concierge-summary.pdf was remade as a one-page A4 sheet in Manrope and the site colours, with the wording rewritten in JoAnne's voice. It now shows "The Executive Day" (not the old "Executive Reset"), says 27+ years, and lists contact@torontoprorn.com instead of the Gmail address. Prices and package lengths are the same as the concierge page. It also says extra hours are $195 USD an hour and that the surgeon decides when a patient is fit to fly. If prices or packages change on the concierge page, the PDF needs remaking too (ask Claude to "remake the concierge PDF").

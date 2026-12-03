@@ -23,7 +23,7 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Karla:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <!-- ===================== STRUCTURED DATA FOR GOOGLE ===================== -->
 <script type="application/ld+json">
@@ -148,7 +148,7 @@
   :root {
     --ink: #12191B; --night: #1B2A2C; --deep: #0E1416; --teal: #2C5F5A; --teal-lt: #3A7A73;
     --blush: #E4CFC6; --sand: #C9B29E; --ivory: #FAF7F3; --line: #E3DCD4; --slate: #4A5A5C;
-    --serif: Fraunces, Georgia, serif; --sans: Karla, system-ui, sans-serif; --mono: 'JetBrains Mono', monospace;
+    --serif: Manrope, system-ui, sans-serif; --sans: Manrope, system-ui, sans-serif; --mono: Manrope, system-ui, sans-serif;
   }
   *, *::before, *::after { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -157,12 +157,12 @@
   a { color: inherit; }
   .wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
   .eyebrow { font-family: var(--mono); font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 500; }
-  .serif { font-family: var(--serif); font-weight: 400; letter-spacing: -.015em; }
+  .serif { font-family: var(--serif); font-weight: 700; letter-spacing: -.03em; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   [data-lucide] { width: 1.1rem; height: 1.1rem; stroke-width: 1.6; }
 
   /* ---- Buttons ---- */
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: 1rem 1.6rem; border-radius: 999px;
+  .btn { font-family: inherit; display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: 1rem 1.6rem; border-radius: 999px;
     font-weight: 700; font-size: .95rem; text-decoration: none; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; cursor: pointer; border: 1px solid transparent; }
   .btn:hover { transform: translateY(-1px); }
   .btn--light { background: var(--blush); color: var(--ink); }
@@ -466,6 +466,9 @@
   .rv { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
   .rv.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } .btn:hover { transform: none; } }
+
+  /* Option A fonts (December 2026): Manrope headings bold and tight */
+  .serif, .hero h1, .route-head h2, .sec-head h2, .stop h3, .tier h3, .tier-hours, .tier-price .amt, .hero-meta strong { font-weight: 700; letter-spacing: -.03em; }
 </style>
 <!-- Microsoft Clarity (visitor analytics) -->
 <script type="text/javascript">
