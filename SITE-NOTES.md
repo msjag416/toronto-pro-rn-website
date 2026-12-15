@@ -196,3 +196,5 @@ JoAnne asked for an SEO article on loose skin and skin removal surgery after GLP
 ## Facebook page link (December 2026)
 
 Every public page has a round Facebook icon in the footer, under the email address, that opens facebook.com/torontoprorninc in a new tab. The main page's Google business information also lists the Facebook page (search index.html for "sameAs"). The icon's size and border are set right on the link, so styles.css does not need rebuilding. To change the Facebook address, search the site for "torontoprorninc".
+
+- December 15, 2026: hero photo replaced with JoAnne's black-blazer portrait on a white background. hero.jpg (1000 x 1250) plus all four avif/webp copies were remade from it.
